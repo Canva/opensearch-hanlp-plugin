@@ -37,7 +37,7 @@ public class DictionaryFileCache {
     private static List<DictionaryFile> customDictionaryFileList = new ArrayList<>();
 
     public static synchronized void configCachePath(Configuration configuration) {
-        cachePath = configuration.getEnvironment().pluginsFile()
+        cachePath = configuration.getEnvironment().pluginsDir()
                 .resolve(AnalysisHanLPPlugin.PLUGIN_NAME)
                 .resolve(DICTIONARY_FILE_CACHE_RECORD_FILE);
     }
